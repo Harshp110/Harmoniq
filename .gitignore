@@ -1,0 +1,11 @@
+# ML / large files
+*.pth
+*.joblib
+*.csv
+
+# Secrets
+client_id.txt
+client_secret.txt
+
+# Cache
+__pycache__/
